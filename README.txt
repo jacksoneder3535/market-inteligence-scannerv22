@@ -1,0 +1,8 @@
+Market Intelligence Scanner V18
+Extract the package. Put all Python files and requirements.txt at the repository root. Include .streamlit/config.toml to apply the high-contrast light theme. Streamlit Community Cloud entry point: app.py. Keep credentials in Streamlit Secrets. For local use, install requirements.txt and run streamlit run app.py. Export any existing portfolios before redeploying.
+
+Use the sidebar Workspace selector and Page list. Today contains the daily shortlist, scan changes, catalyst calendar and forward signal tracker. Markets > Opportunities has raw screen results and the asset-specific Claude counterargument. Use Check fundamentals there to include provider records before sending an AI request. Paid calls require configured Claude access and an explicit click. FRED_API_KEY enables vintage economic data. Enter a contact email under Watchlists and API settings to enable SEC requests.
+
+The session scanner rotates US symbols and crypto pages. It reserves crypto turns for Bitcoin, recent leaders and watchlist IDs. Stocks use dates on the NYSE calendar for forward evaluation. Crypto uses calendar days. Outcomes use scanner observations; a closed or disconnected session can miss a due date. Export signal history before closing and merge it after returning. High-risk entries track net estimated liquidation value and drawdown across observed marks. Export positions from Trading > High-risk lab.
+
+Catalyst calendar includes the published ARB team/investor schedule. Retrieve BLS releases or earnings estimates there and add issuer-confirmed events with original links. Calendar additions, virtual entries and signal tracking are session-local. Source failures and incomplete coverage can leave fields empty.

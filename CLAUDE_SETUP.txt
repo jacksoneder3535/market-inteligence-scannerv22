@@ -1,0 +1,6 @@
+V15: deploy privately, with an eligible account administrator managing API access and billing. In Streamlit Secrets (never GitHub), set:
+ANTHROPIC_API_KEY = "your key"
+CLAUDE_ENABLED = true
+CLAUDE_MONTHLY_BUDGET = 5
+
+Optional model overrides CLAUDE_HAIKU_MODEL and CLAUDE_SONNET_MODEL. Estimated rates are $1/$5 and $3/$15 per million input/output tokens respectively; verify current provider rates, especially if overriding models. Local budget is capped at $10 and can reset if the host replaces the filesystem. Set provider spending controls separately. Do not enable on a public app. No automatic paid calls. Existing free scans remain unchanged. No private holdings are automatically sent to Claude. Document analysis uses collected excerpts, not full filings. No brokerage execution.
